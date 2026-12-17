@@ -1,0 +1,8 @@
+{
+  "appId": "com.tatlidil.peckingorder",
+  "appName": "Pecking Order",
+  "webDir": "dist",
+  "backgroundColor": "#2A1433",
+  "loggingBehavior": "none",
+  "ios": { "contentInset": "never", "scrollEnabled": false, "webContentsDebuggingEnabled": false }
+}
